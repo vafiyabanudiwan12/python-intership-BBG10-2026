@@ -29,3 +29,28 @@ Contrast Adjustment – Adjust the contrast of the photo.
 Background Color Selection – Choose a background color for the print sheet.
 Save Location Selection – Choose the folder where the edited photo will be saved.
 Image Quality Setting – Adjust image quality when exporting the photo.
+
+References:-
+
+*[1] Pillow - Photo Crop / Resize mate*
+Pillow Contributors, “Pillow (PIL Fork) Documentation,”
+https://pillow.readthedocs.io/en/stable/
+
+*[2] tkinter - Window / Button mate*
+Python Software Foundation, “tkinter — Python interface to Tcl/Tk,”
+https://docs.python.org/3/library/tkinter.html
+
+*[3] Python 3 - Language mate*
+Python Software Foundation, “Python 3 Documentation,”
+https://docs.python.org/3/
+
+*[4] GeeksforGeeks - Tutorial mate*
+GeeksforGeeks, “Python Pillow Tutorial,”
+https://www.geeksforgeeks.org/python-pillow-tutorial/
+
+*[5] Real Python - Image Processing mate*
+Real Python, “Image Processing with the Python Pillow Library,”
+https://realpython.com/image-processing-with-the-python-pillow-library/
+
+*[6] Book - Theory mate*
+R. C. Gonzalez and R. E. Woods, _Digital Image Processing_, 4th ed., Pearson, 2018.
