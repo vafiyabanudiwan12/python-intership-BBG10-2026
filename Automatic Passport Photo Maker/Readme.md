@@ -1,4 +1,4 @@
-Automatic Passport Photo Maker
+                                                          Automatic Passport Photo Maker
 
 Student and project
 Student: Diwan vafiya banu Mohamad Yusufsha
