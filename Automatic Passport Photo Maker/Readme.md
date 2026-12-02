@@ -18,6 +18,7 @@ Optionally place multiple copies on a print sheet.
 Save the result to a new file without changing the source.
 
 other features:-
+
 Rotate Image – Rotate the photo left or right.
 Zoom In / Zoom Out – Zoom in or zoom out to view the photo.
 Reset Crop – Reset the crop area to its original position.
