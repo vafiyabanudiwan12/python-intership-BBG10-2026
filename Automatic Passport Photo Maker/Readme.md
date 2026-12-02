@@ -6,6 +6,7 @@ Enrollment id: 2024008352
 Project type: Image utility
 
 Purpose and expected result:-
+
 The application crops and resizes a user-selected photograph to dimensions chosen by the user. It should show a crop preview, preserve the original image, and export a ready-to-use copy. It does not decide whether a photo meets any country's official passport rules unless those rules are added and verified separately.
 
 Main features:-
