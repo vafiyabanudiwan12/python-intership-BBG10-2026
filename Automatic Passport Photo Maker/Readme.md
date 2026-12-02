@@ -51,6 +51,3 @@ https://www.geeksforgeeks.org/python-pillow-tutorial/
 *[5] Real Python - Image Processing mate*
 Real Python, “Image Processing with the Python Pillow Library,”
 https://realpython.com/image-processing-with-the-python-pillow-library/
-
-*[6] Book - Theory mate*
-R. C. Gonzalez and R. E. Woods, _Digital Image Processing_, 4th ed., Pearson, 2018.
