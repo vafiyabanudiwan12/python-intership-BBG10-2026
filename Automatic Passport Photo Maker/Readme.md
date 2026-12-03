@@ -49,12 +49,6 @@ GeeksforGeeks, “Python Pillow Tutorial,”
 https://www.geeksforgeeks.org/python-pillow-tutorial/
 
 *[5] Real Python - Image Processing mate*
-https://realpython.com/image-processing-with-the-python-pillow-library/
+https://realpython.com/image-processing-with-the-python-pillow-librar
 
-Pillow mate:-
-
-https://www.youtube.com/results?search_query=Python+Pillow+tutorial+image+crop+resizetkinter 
-
-https://www.youtube.com/results?search_query=Python+tkinter+tutorial+for+beginners+in+HindiPassport 
-
-https://www.youtube.com/results?search_query=Passport+photo+maker+project+in+Python
+https://www.youtube.com/results?search_query=Python+Pillow+tutorial+image+crop+resizetkint
